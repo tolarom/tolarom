@@ -1,92 +1,212 @@
- <div align="center">
+&#x20;\<div align="center">
 
-# Tola Rom
+# Tola Rom 👋
 
-### Full-Stack Developer | Web Enthusiast | Tech Explorer
+### Full-Stack Developer | Software Engineer | Tech Enthusiast
 
-*"Building things, solving problems, and learning something new with every line of code."*
+*Building meaningful applications, solving problems, and exploring the technology behind them.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tolarom)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/tola-rom-292151374/))
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tola.rom16@gmail.com)
+\<br/>
 
-</div>
+\<a href="[https://github.com/tolarom](https://github.com/tolarom)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/tola-rom-292151374/](https://www.linkedin.com/in/tola-rom-292151374/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="mailto\:tola.rom16@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
 
----
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-### 👋 About Me
-
-Hi! I'm Tola, a developer passionate about building web applications and exploring how technology works behind the scenes.
-
-I enjoy turning ideas into practical solutions, learning new technologies, and improving my software development skills.
-
-- 💻 Interested in Full-Stack Development
-- 🌐 Building modern web applications
-- ⚙️ Exploring Distributed Systems
-- 🐳 Currently learning Docker & DevOps
-- 🚀 Always curious about new technologies
-
-</td>
-<td width="45%" valign="center">
-
-<div align="center">
-
-### 📊 Most Used Languages
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tolarom&layout=compact&theme=tokyonight&hide_border=true" width="100%"/>
-
-</div>
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="55%" valign="top">
 
-### 🛠️ Technologies & Tools
+## 👨‍💻 About Me
 
-**Languages**
+Hi! I'm Tola, a developer passionate about building web applications and exploring software engineering.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+I enjoy working across the stack, from designing user interfaces to developing backend services and managing databases.
 
-**Frontend**
+- 💻 Focused on Full-Stack Development
+- 🌐 Interested in Web Application Architecture
+- ⚙️ Exploring Backend & Distributed Systems
+- 🐳 Learning Docker and DevOps
+- 🔍 Interested in System Design and Infrastructure
+- 🚀 Always learning and building new things
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+\</td>
+\<td width="45%" valign="center">
 
-**Database**
+\<div align="center">
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+## 📊 Most Used Languages
 
-**DevOps & Tools**
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tolarom&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=tolarom\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" width="100%" />
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+\</div>
 
----
-
-### 📈 GitHub Statistics
-
-<img src="https://github-readme-stats.vercel.app/api?username=tolarom&show_icons=true&theme=tokyonight&hide_border=true" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=tolarom&theme=tokyonight&hide_border=true" width="49%"/>
-
----
-
-### 🎯 Current Focus
-
-Learning Docker, exploring DevOps practices, and building better full-stack applications.
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=tolarom&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+## 🛠️ Technical Skills & Technologies
 
-**Thanks for visiting my profile! 😊**
+\<div align="center">
 
-</div>
+### 💻 Programming Languages
+
+\<img src="[https://skillicons.dev/icons?i=js,ts,java,python,rust,c,cpp&theme=dark](https://skillicons.dev/icons?i=js,ts,java,python,rust,c,cpp\&theme=dark)" />
+
+### 🎨 Frontend Development
+
+\<img src="[https://skillicons.dev/icons?i=html,css,tailwind,angular,vue&theme=dark](https://skillicons.dev/icons?i=html,css,tailwind,angular,vue\&theme=dark)" />
+
+### ⚙️ Backend Development
+
+\<img src="[https://skillicons.dev/icons?i=spring,nodejs,nestjs&theme=dark](https://skillicons.dev/icons?i=spring,nodejs,nestjs\&theme=dark)" />
+
+**Additional Skills**
+
+RESTful APIs · JWT Authentication · WebSockets · API Integration
+
+### 🗄️ Databases & Data Management
+
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,mongodb\&theme=dark)" />
+
+**Additional Skills**
+
+SQL · Database Design · Data Modeling · Query Optimization
+
+### ☁️ DevOps & Infrastructure
+
+\<img src="[https://skillicons.dev/icons?i=docker,jenkins,ansible,aws,nginx,linux,ubuntu&theme=dark](https://skillicons.dev/icons?i=docker,jenkins,ansible,aws,nginx,linux,ubuntu\&theme=dark)" />
+
+**Additional Skills**
+
+CI/CD · Containerization · Server Deployment · Linux Administration
+
+### 🔧 Tools & Development Environment
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,bash&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,bash\&theme=dark)" />
+
+### 🧠 Core Concepts
+
+`Object-Oriented Programming` · `Data Structures & Algorithms`
+
+`Software Architecture` · `Distributed Systems`
+
+`Networking Fundamentals` · `API Design`
+
+\</div>
+
+---
+
+## 🚀 Featured Projects
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🌐 PMS – Planning Management System
+
+A centralized project and task management platform.
+
+- Angular frontend
+- Tailwind CSS & Angular Material
+- REST API integration
+- Real-time application features
+
+\</td>
+\<td width="50%" valign="top">
+
+### 📚 Library Management System
+
+A web application for managing library borrowing and book tracking.
+
+- Java & Spring Boot
+- MySQL
+- Spring Security
+- JWT Authentication
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🏠 Terrain Rental System
+
+A backend application for managing property rental operations.
+
+- Spring Boot
+- PostgreSQL
+- Spring Data JPA
+- Docker
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🤖 AI Classification Chatbot
+
+Exploring AI-powered topic and subtopic classification.
+
+- Angular
+- NestJS
+- REST APIs
+- Database integration
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 📈 GitHub Statistics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=tolarom&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=tolarom\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img height="165" src="[https://streak-stats.demolab.com?user=tolarom&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=tolarom\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>\<br/>
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tolarom&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=tolarom\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+
+\</div>
+
+---
+
+## 🎯 Currently Exploring
+
+- 🐳 Docker & Container Orchestration
+- ☁️ DevOps & CI/CD Automation
+- 🏗️ Backend Architecture & System Design
+- 🔄 Distributed Systems
+- 🚀 Scalable Web Applications
+
+---
+
+## 🤝 Let's Connect
+
+\<div align="center">
+
+I'm always interested in learning, collaborating, and building interesting projects with other developers.
+
+\<a href="[https://github.com/tolarom](https://github.com/tolarom)">   \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" /> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=tolarom&label=Profile%20Views&color=blue&style=flat-square](https://komarev.com/ghpvc/?username=tolarom\&label=Profile%20Views\&color=blue\&style=flat-square)" />
+
+### Thanks for visiting my profile! 💙
+
+*"Code. Learn. Build. Repeat."*
+
+\</div>
