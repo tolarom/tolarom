@@ -74,8 +74,8 @@ I enjoy turning ideas into practical solutions, learning new technologies, and i
 
 ### 📈 GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=tolarom11&show_icons=true&theme=tokyonight&hide_border=true" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=tolarom11&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=tolarom&show_icons=true&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=tolarom&theme=tokyonight&hide_border=true" width="49%"/>
 
 ---
 
@@ -85,7 +85,7 @@ Learning Docker, exploring DevOps practices, and building better full-stack appl
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=tolarom11&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=tolarom&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
 
 **Thanks for visiting my profile! 😊**
 
