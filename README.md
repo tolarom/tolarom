@@ -37,7 +37,7 @@ I enjoy turning ideas into practical solutions, learning new technologies, and i
 
 ### 📊 Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tolarom11&layout=compact&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tolarom&layout=compact&theme=tokyonight&hide_border=true" width="100%"/>
 
 </div>
 
