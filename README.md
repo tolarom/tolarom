@@ -24,17 +24,18 @@
 </p><p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=tolarom&amp;label=Profile%20views&amp;color=087CAF&amp;style=flat-square">
 </p><details>
-<summary><strong>Featured projects and technical skills</strong></summary>Project	What it does	Built with
-Planning Management System (PMS)	Brings projects and tasks into one workspace with real-time updates.	Angular, Tailwind CSS, Angular Material, REST APIs
-Library Management System	Tracks books and borrowing, with authenticated access.	Java, Spring Boot, MySQL, Spring Security, JWT
-Terrain Rental System	Provides a backend for managing property rentals.	Spring Boot, PostgreSQL, Spring Data JPA, Docker
-AI Classification Chatbot	Explores how a chatbot can classify input by topic and subtopic.	Angular, NestJS, REST APIs
-Browse my repositories →
-Technical skills
-- Languages — JavaScript, TypeScript, Java, Python, Rust, C, C++
-- Frontend — Angular, Vue, HTML, CSS, Tailwind CSS
-- Backend — Spring Boot, Node.js, NestJS, REST APIs, JWT authentication, WebSockets
-- Databases — PostgreSQL, MySQL, MongoDB, SQL, data modeling and query optimization
-- Infrastructure — Docker, Jenkins, Ansible, AWS, NGINX, Linux, Ubuntu
-- Development tools — Git, GitHub, VS Code, IntelliJ IDEA, Postman, Figma, Bash
+<summary><strong>Featured projects</strong></summary><h3>Planning Management System (PMS)</h3>
+<p>Brings projects and tasks into one workspace with real-time updates.<br><em>Angular, Tailwind CSS, Angular Material, REST APIs</em></p><h3>Library Management System</h3>
+<p>Tracks books and borrowing, with authenticated access.<br><em>Java, Spring Boot, MySQL, Spring Security, JWT</em></p><h3>Terrain Rental System</h3>
+<p>Provides a backend for managing property rentals.<br><em>Spring Boot, PostgreSQL, Spring Data JPA, Docker</em></p><h3>AI Classification Chatbot</h3>
+<p>Explores how a chatbot can classify input by topic and subtopic.<br><em>Angular, NestJS, REST APIs</em></p><p><a href="https://github.com/tolarom?tab=repositories">Browse my repositories →</a></p>
+</details><details>
+<summary><strong>Technical skills</strong></summary><ul>
+  <li><strong>Languages</strong> — JavaScript, TypeScript, Java, Python, Rust, C, C++</li>
+  <li><strong>Frontend</strong> — Angular, Vue, HTML, CSS, Tailwind CSS</li>
+  <li><strong>Backend</strong> — Spring Boot, Node.js, NestJS, REST APIs, JWT authentication, WebSockets</li>
+  <li><strong>Databases</strong> — PostgreSQL, MySQL, MongoDB, SQL, data modeling and query optimization</li>
+  <li><strong>Infrastructure</strong> — Docker, Jenkins, Ansible, AWS, NGINX, Linux, Ubuntu</li>
+  <li><strong>Development tools</strong> — Git, GitHub, VS Code, IntelliJ IDEA, Postman, Figma, Bash</li>
+</ul>
 </details>
